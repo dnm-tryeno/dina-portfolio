@@ -6,7 +6,7 @@
   <style>
     @page {
       size: A4;
-      margin: 12mm 14mm 12mm 14mm;
+      margin: 0;
     }
     * {
       box-sizing: border-box;
@@ -17,19 +17,24 @@
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
       color: #1e293b;
       background: #ffffff;
-      font-size: 9pt;
-      line-height: 1.38;
+      font-size: 8.6pt;
+      line-height: 1.36;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
     }
-    .header {
-      border-bottom: 2.5px solid #0284c7;
-      padding-bottom: 10px;
-      margin-bottom: 10px;
+
+    /* ================= FULL-BLEED EXECUTIVE HERO (PAGE 1) ================= */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #162544 65%, #0c4a6e 100%);
+      color: #f8fafc;
+      padding: 11mm 13mm 9mm 13mm;
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
+      align-items: center;
       gap: 14px;
+      border-bottom: 3px solid #0ea5e9;
     }
-    .header-left {
+    .hero-left {
       flex: 1;
       min-width: 0;
     }
@@ -40,47 +45,57 @@
       flex-wrap: wrap;
     }
     .name {
-      font-size: 21pt;
+      font-size: 21.5pt;
       font-weight: 800;
-      color: #0f172a;
-      letter-spacing: -0.5px;
-      line-height: 1.1;
+      color: #ffffff;
+      letter-spacing: -0.4px;
+      line-height: 1.08;
     }
     .exp-badge {
-      font-size: 8.5pt;
+      font-size: 8pt;
       font-weight: 700;
-      color: #0284c7;
-      background: #f0f9ff;
-      border: 1px solid #bae6fd;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.45);
       padding: 2.5px 8px;
-      border-radius: 6px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
       white-space: nowrap;
     }
     .title {
-      font-size: 10.5pt;
-      font-weight: 700;
-      color: #0284c7;
+      font-size: 10pt;
+      font-weight: 600;
+      color: #7dd3fc;
       margin-top: 4px;
-      margin-bottom: 6px;
+      margin-bottom: 7px;
     }
-    .contact-bar {
-      font-size: 8.3pt;
-      color: #475569;
+    .contact-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      font-size: 8pt;
+      color: #cbd5e1;
+    }
+    .contact-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 4px 10px;
+      align-items: center;
+      gap: 5px 10px;
     }
-    .contact-bar a {
-      color: #0284c7;
+    .contact-row a {
+      color: #e0f2fe;
       text-decoration: none;
       font-weight: 600;
     }
+    .sep {
+      color: #475569;
+    }
     .photo-box {
       width: 92px;
-      height: 112px;
-      padding: 2px;
-      border-radius: 6px;
-      border: 1px solid #cbd5e1;
+      height: 110px;
+      padding: 2.5px;
+      border-radius: 8px;
+      border: 1.5px solid rgba(125, 211, 252, 0.7);
       background: #ffffff;
       flex-shrink: 0;
     }
@@ -89,64 +104,112 @@
       height: 100%;
       object-fit: cover;
       object-position: top center;
-      border-radius: 4px;
+      border-radius: 5.5px;
       display: block;
     }
-    .section-title {
-      font-size: 10pt;
+
+    /* ================= PAGE 1 TWO-COLUMN BODY ================= */
+    .p1-body {
+      padding: 8.5mm 13mm 8mm 13mm;
+      display: grid;
+      grid-template-columns: 31% 69%;
+      gap: 13px;
+      align-items: start;
+    }
+    .sidebar-panel {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-top: 3px solid #0284c7;
+      border-radius: 8px;
+      padding: 10px 10px 11px 10px;
+    }
+    .sec-head {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 9.5pt;
       font-weight: 800;
       color: #0f172a;
       text-transform: uppercase;
       letter-spacing: 0.7px;
       border-bottom: 1.5px solid #e2e8f0;
-      padding-bottom: 2.5px;
-      margin-top: 10px;
-      margin-bottom: 6px;
+      padding-bottom: 3px;
+      margin-bottom: 7px;
+    }
+    .sec-head::before {
+      content: '';
+      width: 3.5px;
+      height: 12px;
+      border-radius: 2px;
+      background: #0284c7;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    .skill-block {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-left: 2.5px solid #0ea5e9;
+      border-radius: 6px;
+      padding: 6px 7.5px;
+      margin-bottom: 7px;
+    }
+    .skill-block:last-child {
+      margin-bottom: 0;
+    }
+    .skill-label {
+      font-size: 7.7pt;
+      font-weight: 800;
+      color: #0369a1;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-bottom: 2.5px;
+    }
+    .skill-text {
+      font-size: 7.9pt;
+      color: #334155;
+      line-height: 1.36;
+    }
+
+    .summary-card {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-left: 3.5px solid #0284c7;
+      border-radius: 7px;
+      padding: 8px 10px;
+      margin-bottom: 10px;
     }
     .summary-text {
-      font-size: 8.8pt;
-      color: #334155;
-      text-align: justify;
-      line-height: 1.42;
+      font-size: 8.3pt;
+      color: #1e293b;
+      line-height: 1.4;
+      text-align: left;
     }
-    .skills-grid {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-    .skills-category {
-      font-size: 8.5pt;
-      color: #334155;
-      line-height: 1.38;
-    }
-    .skills-category strong {
-      color: #0f172a;
-      font-weight: 700;
-    }
-    .exp-item {
-      margin-bottom: 8px;
-    }
+
     .exp-header {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      gap: 8px;
-      margin-bottom: 3px;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
     }
     .exp-company {
-      font-size: 10pt;
-      font-weight: 700;
+      font-size: 9.8pt;
+      font-weight: 800;
       color: #0f172a;
     }
     .exp-role {
-      font-size: 9.2pt;
+      font-size: 8.8pt;
       font-weight: 700;
       color: #0284c7;
     }
     .exp-date {
-      font-size: 8.3pt;
-      font-weight: 600;
-      color: #64748b;
+      font-size: 7.8pt;
+      font-weight: 700;
+      color: #0369a1;
+      background: #e0f2fe;
+      padding: 1.5px 6px;
+      border-radius: 4px;
       white-space: nowrap;
     }
     .bullets {
@@ -156,121 +219,188 @@
     }
     .bullets li {
       position: relative;
-      padding-left: 14px;
+      padding-left: 12px;
       margin-bottom: 2.5px;
-      font-size: 8.5pt;
+      font-size: 8.1pt;
       color: #334155;
+      line-height: 1.34;
     }
     .bullets li::before {
       content: '▸';
       position: absolute;
-      left: 1px;
+      left: 0;
       color: #0284c7;
       font-weight: bold;
     }
+
     .projects-header {
-      font-size: 8.8pt;
-      font-weight: 700;
+      font-size: 8.4pt;
+      font-weight: 800;
       color: #0f172a;
-      margin-top: 7px;
+      margin-top: 8px;
       margin-bottom: 5px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
     }
     .project-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 5px 10px;
+      gap: 5px 8px;
     }
     .project-item {
       background: #f8fafc;
       border: 1px solid #e2e8f0;
+      border-left: 2.5px solid #0284c7;
       border-radius: 6px;
       padding: 5px 7px;
     }
+    .project-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
     .project-title {
-      font-size: 8.3pt;
+      font-size: 8pt;
       font-weight: 700;
       color: #0f172a;
     }
     .project-badge {
-      font-size: 7pt;
+      font-size: 6.7pt;
       font-weight: 700;
-      color: #0284c7;
+      color: #0369a1;
       background: #e0f2fe;
-      padding: 1px 5px;
+      padding: 1px 4.5px;
       border-radius: 4px;
-      margin-left: 4px;
       white-space: nowrap;
     }
     .project-desc {
-      font-size: 7.7pt;
+      font-size: 7.4pt;
       color: #475569;
       line-height: 1.28;
       margin-top: 2px;
     }
+
+    /* ================= PAGE 2 ================= */
     .page-break {
       page-break-before: always;
     }
-    .header-p2 {
-      border-bottom: 2px solid #0284c7;
-      padding-bottom: 7px;
-      margin-bottom: 10px;
-    }
-    .header-p2-row {
+    .hero-p2 {
+      background: linear-gradient(135deg, #0f172a 0%, #162544 65%, #0c4a6e 100%);
+      color: #ffffff;
+      padding: 7mm 13mm;
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
+      align-items: center;
+      border-bottom: 2.5px solid #0ea5e9;
+    }
+    .hero-p2-name {
+      font-size: 13pt;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+    }
+    .hero-p2-sub {
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: #7dd3fc;
+      margin-top: 1px;
+    }
+    .hero-p2-contact {
+      font-size: 8pt;
+      color: #e2e8f0;
+      font-weight: 600;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .hero-p2-contact a {
+      color: #e0f2fe;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .p2-body {
+      padding: 8mm 13mm 9mm 13mm;
     }
     .metrics-bar {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 10px;
-      margin-top: 6px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
     .metric-card {
       background: #f8fafc;
       border: 1px solid #e2e8f0;
-      border-radius: 8px;
-      padding: 7px;
+      border-top: 3px solid #0284c7;
+      border-radius: 7px;
+      padding: 8px 6px;
       text-align: center;
     }
     .metric-num {
-      font-size: 12.5pt;
+      font-size: 13.5pt;
       font-weight: 800;
-      color: #0284c7;
+      color: #0f172a;
     }
     .metric-label {
-      font-size: 7.2pt;
-      font-weight: 600;
-      color: #64748b;
+      font-size: 7pt;
+      font-weight: 700;
+      color: #0369a1;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.4px;
+      margin-top: 1px;
+    }
+
+    .p2-section {
+      margin-bottom: 11px;
+    }
+    .p2-bullets li {
+      font-size: 8.4pt;
+      margin-bottom: 3px;
+    }
+
+    .arch-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 9px 11px;
+    }
+    .edu-box {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-radius: 8px;
+      padding: 8px 11px;
+      font-size: 8.3pt;
+      color: #1e293b;
+      line-height: 1.45;
     }
   </style>
 </head>
 <body>
 
   <!-- ================= PAGE 1 ================= -->
-  <div class="header">
-    <div class="header-left">
+  <div class="hero">
+    <div class="hero-left">
       <div class="name-row">
         <h1 class="name">DINA NATH MAURYA</h1>
         <span class="exp-badge">6.5+ YEARS EXP</span>
       </div>
       <div class="title">Senior Full Stack &amp; AI-Assisted Developer | Mobile, Web &amp; Backend Systems Architect</div>
-      <div class="contact-bar">
-        <span>📍 Remote | Varanasi, UP, India</span>
-        <span>•</span>
-        <span>📞 +91 97939 53764</span>
-        <span>•</span>
-        <span>✉️ dnm.dpm@gmail.com</span>
-      </div>
-      <div class="contact-bar" style="margin-top: 3px;">
-        <span>🌐 Portfolio: <a href="https://dina-portfolio-neon.vercel.app">dina-portfolio-neon.vercel.app</a></span>
-        <span>•</span>
-        <span>💼 LinkedIn: <a href="https://www.linkedin.com/in/dina-nath-maurya-0a738282/">linkedin.com/in/dina-nath-maurya-0a738282</a></span>
-        <span>•</span>
-        <span>💻 GitHub: <a href="https://github.com/dnm-tryeno">github.com/dnm-tryeno</a></span>
+      <div class="contact-grid">
+        <div class="contact-row">
+          <span>📍 Remote | Varanasi, UP, India</span>
+          <span class="sep">|</span>
+          <span>📞 <a href="tel:+919793953764">+91 97939 53764</a></span>
+          <span class="sep">|</span>
+          <span>✉️ <a href="mailto:dnm.dpm@gmail.com">dnm.dpm@gmail.com</a></span>
+        </div>
+        <div class="contact-row">
+          <span>🌐 Portfolio: <a href="https://dina-portfolio-neon.vercel.app">dina-portfolio-neon.vercel.app</a></span>
+          <span class="sep">|</span>
+          <span>💻 GitHub: <a href="https://github.com/dnm-tryeno">github.com/dnm-tryeno</a></span>
+        </div>
+        <div class="contact-row">
+          <span>💼 LinkedIn: <a href="https://www.linkedin.com/in/dina-nath-maurya-0a738282/">linkedin.com/in/dina-nath-maurya-0a738282</a></span>
+        </div>
       </div>
     </div>
     <div class="photo-box">
@@ -278,157 +408,235 @@
     </div>
   </div>
 
-  <div class="section-title">Professional Summary</div>
-  <p class="summary-text">
-    Versatile and results-driven <strong>Senior Full Stack &amp; AI-Assisted Developer</strong> with <strong>6.5+ years of experience</strong> architecting, engineering, and launching production applications across <strong>Mobile (Flutter / React Native for iOS &amp; Android)</strong>, <strong>Modern Web (Next.js / React / TypeScript)</strong>, and <strong>Backend Cloud Infrastructure (Node.js, PostgreSQL, MySQL, Prisma)</strong>. Proven track record of shipping <strong>9 live production apps</strong> to the Apple App Store and Google Play Store alongside real-time WebSockets (Socket.io), Agora RTC video streaming, and secure Stripe/Razorpay payment gateways. Leverages AI-assisted engineering workflows with strict architectural and code review to accelerate delivery, testing (Vitest/Playwright), and cross-border enterprise builds for Japanese clients (<strong>Del-Qui Japan</strong>) and <strong>Tryeno India</strong>.
-  </p>
+  <div class="p1-body">
+    <!-- LEFT SIDEBAR: CORE TECHNICAL STACK -->
+    <aside class="sidebar-panel">
+      <div class="sec-head">Core Tech Stack</div>
 
-  <div class="section-title">Core Technical Stack</div>
-  <div class="skills-grid">
-    <div class="skills-category"><strong>• Mobile &amp; Frontend:</strong> Flutter 3.x, Dart, React Native, Next.js, React.js, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML5/CSS3, Riverpod, BLoC, Clean Architecture.</div>
-    <div class="skills-category"><strong>• Backend &amp; Databases:</strong> Node.js, Express, RESTful APIs, Prisma ORM, PostgreSQL, MySQL, Firebase (Firestore, Auth, Cloud Functions), SQLite, Hive, WebSockets (Socket.io).</div>
-    <div class="skills-category"><strong>• AI-Assisted &amp; Real-Time:</strong> AI Coding &amp; Testing Workflows, Agora RTC Audio/Video SDK, Stripe &amp; Razorpay Gateways, Google Maps GPS Telemetry, FCM Push Notifications, Cloudflare R2 / Vercel Blob.</div>
-    <div class="skills-category"><strong>• Cloud, DevOps &amp; Stores:</strong> Google Play Console, Apple App Store Connect, TestFlight, Vercel, Docker, GitHub Actions, Bitrise CI/CD, Vitest, Playwright E2E, Android SDK, iOS Xcode.</div>
-  </div>
+      <div class="skill-block">
+        <div class="skill-label">Mobile &amp; Frontend</div>
+        <div class="skill-text">
+          Flutter 3.x, Dart, React Native, Next.js, React.js, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML5/CSS3, Riverpod, BLoC, Clean Architecture.
+        </div>
+      </div>
 
-  <div class="section-title">Professional Experience</div>
+      <div class="skill-block">
+        <div class="skill-label">Backend &amp; Databases</div>
+        <div class="skill-text">
+          Node.js, Express, RESTful APIs, Prisma ORM, PostgreSQL, MySQL, Firebase (Firestore, Auth, Cloud Functions), SQLite, Hive, WebSockets (Socket.io).
+        </div>
+      </div>
 
-  <!-- Tryeno India -->
-  <div class="exp-item">
-    <div class="exp-header">
-      <div>
-        <span class="exp-company">Tryeno India</span> — <span class="exp-role">Senior Full Stack Developer &amp; Mobile Lead</span>
+      <div class="skill-block">
+        <div class="skill-label">AI-Assisted &amp; Real-Time</div>
+        <div class="skill-text">
+          AI Coding &amp; Testing Workflows, Agora RTC Audio/Video SDK, Stripe &amp; Razorpay Gateways, Google Maps GPS Telemetry, FCM Push Notifications, Cloudflare R2 / Vercel Blob.
+        </div>
       </div>
-      <span class="exp-date">June 2021 – Present | Varanasi, India</span>
-    </div>
-    <ul class="bullets">
-      <li>Architected and delivered 9+ commercial mobile apps and Next.js/React web platforms end-to-end across EdTech, FinTech, POS, and On-Demand domains.</li>
-      <li>Designed scalable REST APIs, NextAuth/JWT authentication, Prisma/PostgreSQL &amp; MySQL schemas, and cloud object storage pipelines (Cloudflare R2 / Vercel Blob).</li>
-      <li>Applied AI-assisted development, automated unit testing (Vitest), and Playwright E2E verification to ship features rapidly with high code quality.</li>
-      <li>Integrated real-time sockets, live GPS driver telemetry, Stripe/Razorpay payment flows, and Agora RTC live audio/video rooms.</li>
-      <li>Managed complete Apple App Store Connect &amp; Google Play Console releases, mentoring engineers and enforcing Clean Architecture code reviews.</li>
-    </ul>
 
-    <div class="projects-header">Commercial Production Platforms (Tryeno India):</div>
-    <div class="project-grid">
-      <div class="project-item">
-        <span class="project-title">FurryCat – Tournament Platform</span><span class="project-badge">App Store | Play Store</span>
-        <div class="project-desc">Esports tournament platform with team creation, bracket matchmaking, live expense analytics, and real-time updates.</div>
+      <div class="skill-block">
+        <div class="skill-label">Cloud, DevOps &amp; Stores</div>
+        <div class="skill-text">
+          Google Play Console, Apple App Store Connect, TestFlight, Vercel, Docker, GitHub Actions, Bitrise CI/CD, Vitest, Playwright E2E, Android SDK, iOS Xcode.
+        </div>
       </div>
-      <div class="project-item">
-        <span class="project-title">Jhatpat Electrician – On-Demand</span><span class="project-badge">Play Store</span>
-        <div class="project-desc">Multi-tier service platform with Customer, Technician, and Admin modules, real-time job dispatch, and live geolocation.</div>
+    </aside>
+
+    <!-- RIGHT MAIN COLUMN: SUMMARY + TRYENO EXPERIENCE + 8 PLATFORMS -->
+    <main>
+      <div class="sec-head">Professional Summary</div>
+      <div class="summary-card">
+        <p class="summary-text">
+          Versatile and results-driven <strong>Senior Full Stack &amp; AI-Assisted Developer</strong> with <strong>6.5+ years of experience</strong> architecting, engineering, and launching production applications across <strong>Mobile (Flutter / React Native for iOS &amp; Android)</strong>, <strong>Modern Web (Next.js / React / TypeScript)</strong>, and <strong>Backend Cloud Infrastructure (Node.js, PostgreSQL, MySQL, Prisma)</strong>. Proven track record of shipping <strong>9 live production apps</strong> to the Apple App Store and Google Play Store alongside real-time WebSockets (Socket.io), Agora RTC video streaming, and secure Stripe/Razorpay payment gateways. Leverages AI-assisted engineering workflows with strict architectural and code review to accelerate delivery, testing (Vitest/Playwright), and cross-border enterprise builds for Japanese clients (<strong>Del-Qui Japan</strong>) and <strong>Tryeno India</strong>.
+        </p>
       </div>
-      <div class="project-item">
-        <span class="project-title">ShopKeep POS – Inventory &amp; Billing</span><span class="project-badge">Play Store</span>
-        <div class="project-desc">Point-of-sale inventory system with barcode scanning, automated PDF invoice generation, cloud sync, and role access.</div>
+
+      <div class="sec-head">Professional Experience</div>
+      <div class="exp-header">
+        <div>
+          <span class="exp-company">Tryeno India</span> — <span class="exp-role">Senior Full Stack Developer &amp; Mobile Lead</span>
+        </div>
+        <span class="exp-date">June 2021 – Present | Varanasi, India</span>
       </div>
-      <div class="project-item">
-        <span class="project-title">Smart School &amp; Coaching Suite</span><span class="project-badge">App Store | Play Store</span>
-        <div class="project-desc">EdTech institutional suite with attendance tracking, video classroom streaming, study repository, and fee ledger.</div>
+      <ul class="bullets">
+        <li>Architected and delivered 9+ commercial mobile apps and Next.js/React web platforms end-to-end across EdTech, FinTech, POS, and On-Demand domains.</li>
+        <li>Designed scalable REST APIs, NextAuth/JWT authentication, Prisma/PostgreSQL &amp; MySQL schemas, and cloud object storage pipelines (Cloudflare R2 / Vercel Blob).</li>
+        <li>Applied AI-assisted development, automated unit testing (Vitest), and Playwright E2E verification to ship features rapidly with high code quality.</li>
+        <li>Integrated real-time sockets, live GPS driver telemetry, Stripe/Razorpay payment flows, and Agora RTC live audio/video rooms.</li>
+        <li>Managed complete Apple App Store Connect &amp; Google Play Console releases, mentoring engineers and enforcing Clean Architecture code reviews.</li>
+      </ul>
+
+      <div class="projects-header">Commercial Production Platforms (Tryeno India)</div>
+      <div class="project-grid">
+        <div class="project-item">
+          <div class="project-top">
+            <span class="project-title">FurryCat – Tournament</span>
+            <span class="project-badge">App Store | Play Store</span>
+          </div>
+          <div class="project-desc">Esports tournament platform with team creation, bracket matchmaking, live expense analytics, and real-time updates.</div>
+        </div>
+        <div class="project-item">
+          <div class="project-top">
+            <span class="project-title">Jhatpat Electrician</span>
+            <span class="project-badge">Play Store</span>
+          </div>
+          <div class="project-desc">Multi-tier service platform with Customer, Technician, and Admin modules, real-time job dispatch, and live geolocation.</div>
+        </div>
+        <div class="project-item">
+          <div class="project-top">
+            <span class="project-title">ShopKeep POS – Billing</span>
+            <span class="project-badge">Play Store</span>
+          </div>
+          <div class="project-desc">Point-of-sale inventory system with barcode scanning, automated PDF invoice generation, cloud sync, and role access.</div>
+        </div>
+        <div class="project-item">
+          <div class="project-top">
+            <span class="project-title">Smart School &amp; Coaching</span>
+            <span class="project-badge">App Store | Play Store</span>
+          </div>
+          <div class="project-desc">EdTech institutional suite with attendance tracking, video classroom streaming, study repository, and fee ledger.</div>
+        </div>
+        <div class="project-item">
+          <div class="project-top">
+            <span class="project-title">Chess Kidz Klub Portal</span>
+            <span class="project-badge">Next.js | PostgreSQL</span>
+          </div>
+          <div class="project-desc">Full-stack academy &amp; student portal with Prisma, Cloudflare R2 storage, coach feedback analytics, and automated file retention.</div>
+        </div>
+        <div class="project-item">
+          <div class="project-top">
+            <span class="project-title">BestInCity – Discovery</span>
+            <span class="project-badge">Play Store</span>
+          </div>
+          <div class="project-desc">Hyperlocal business &amp; merchant directory app with category discovery, merchant onboarding APIs, and FCM notifications.</div>
+        </div>
+        <div class="project-item">
+          <div class="project-top">
+            <span class="project-title">UdharKhata – Credit Book</span>
+            <span class="project-badge">Play Store</span>
+          </div>
+          <div class="project-desc">Financial credit/debit ledger with automated WhatsApp payment reminder links, customer PDF statements, and daily backup.</div>
+        </div>
+        <div class="project-item">
+          <div class="project-top">
+            <span class="project-title">Invoice Studio – Billing</span>
+            <span class="project-badge">Play Store</span>
+          </div>
+          <div class="project-desc">Fast invoicing engine with multi-currency support, customizable taxes, item catalogs, and direct WhatsApp sharing.</div>
+        </div>
       </div>
-      <div class="project-item">
-        <span class="project-title">Chess Kidz Klub – EdTech Web Portal</span><span class="project-badge">Next.js | PostgreSQL</span>
-        <div class="project-desc">Full-stack academy &amp; student portal with Prisma, Cloudflare R2 storage, coach feedback analytics, and automated file retention.</div>
-      </div>
-      <div class="project-item">
-        <span class="project-title">BestInCity – Local Discovery</span><span class="project-badge">Play Store</span>
-        <div class="project-desc">Hyperlocal business &amp; merchant directory app with category discovery, merchant onboarding APIs, and FCM notifications.</div>
-      </div>
-      <div class="project-item">
-        <span class="project-title">UdharKhata – Digital Credit Book</span><span class="project-badge">Play Store</span>
-        <div class="project-desc">Financial credit/debit ledger with automated WhatsApp payment reminder links, customer PDF statements, and daily backup.</div>
-      </div>
-      <div class="project-item">
-        <span class="project-title">Invoice Studio – Quick Billing Maker</span><span class="project-badge">Play Store</span>
-        <div class="project-desc">Fast invoicing engine with multi-currency support, customizable taxes, item catalogs, and direct WhatsApp sharing.</div>
-      </div>
-    </div>
+    </main>
   </div>
 
   <!-- ================= PAGE 2 ================= -->
   <div class="page-break"></div>
 
-  <div class="header-p2">
-    <div class="header-p2-row">
-      <h2 style="font-size: 13.5pt; font-weight: 800; color: #0f172a;">DINA NATH MAURYA</h2>
-      <span style="font-size: 8.3pt; color: #64748b; font-weight: 600;">dnm.dpm@gmail.com • +91 97939 53764</span>
+  <div class="hero-p2">
+    <div>
+      <div class="hero-p2-name">DINA NATH MAURYA</div>
+      <div class="hero-p2-sub">Senior Full Stack &amp; AI-Assisted Developer | Mobile, Web &amp; Backend Systems Architect</div>
     </div>
-    <div style="font-size: 9.2pt; font-weight: 700; color: #0284c7;">Senior Full Stack &amp; AI-Assisted Developer | Mobile, Web &amp; Backend Systems Architect</div>
-  </div>
-
-  <!-- Production Metrics -->
-  <div class="metrics-bar">
-    <div class="metric-card">
-      <div class="metric-num">6.5+</div>
-      <div class="metric-label">Years Production Exp</div>
-    </div>
-    <div class="metric-card">
-      <div class="metric-num">9</div>
-      <div class="metric-label">Live Store Apps</div>
-    </div>
-    <div class="metric-card">
-      <div class="metric-num">15+</div>
-      <div class="metric-label">Full-Stack Systems</div>
-    </div>
-    <div class="metric-card">
-      <div class="metric-num">100K+</div>
-      <div class="metric-label">End Users Served</div>
+    <div class="hero-p2-contact">
+      <div><a href="mailto:dnm.dpm@gmail.com">dnm.dpm@gmail.com</a> • <a href="tel:+919793953764">+91 97939 53764</a></div>
+      <div style="margin-top: 1px;"><a href="https://dina-portfolio-neon.vercel.app" style="color: #7dd3fc;">dina-portfolio-neon.vercel.app</a></div>
     </div>
   </div>
 
-  <div class="section-title">International Enterprise Client Delivery</div>
-
-  <!-- Del-Qui Japan (framed cleanly as International Client Delivery alongside Tryeno leadership) -->
-  <div class="exp-item">
-    <div class="exp-header">
-      <div>
-        <span class="exp-company">Del-Qui Japan (Enterprise Client Engagement)</span> — <span class="exp-role">Senior Full Stack Mobile Engineer</span>
+  <div class="p2-body">
+    <!-- Production Metrics -->
+    <div class="metrics-bar">
+      <div class="metric-card">
+        <div class="metric-num">6.5+</div>
+        <div class="metric-label">Years Production Exp</div>
       </div>
-      <span class="exp-date">Nov 2023 – Mar 2026 | Remote (Tokyo, Japan)</span>
+      <div class="metric-card">
+        <div class="metric-num">9</div>
+        <div class="metric-label">Live Store Apps</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-num">15+</div>
+        <div class="metric-label">Full-Stack Systems</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-num">100K+</div>
+        <div class="metric-label">End Users Served</div>
+      </div>
     </div>
-    <ul class="bullets">
-      <li>Engineered high-concurrency real-time interactive systems under rigorous Japanese software engineering standards and bi-weekly Agile sprints.</li>
-      <li>Developed multi-participant live video rooms using Agora RTC SDK with seat reservation, audio moderation, interactive gifts, and real-time socket events.</li>
-      <li>Architected an On-Demand Food Delivery dual-app ecosystem (Customer App + Courier Driver App) featuring live Google Maps GPS tracking and Socket.io dispatch.</li>
-      <li>Refactored state management to Riverpod 2.x, optimizing widget rebuilds to achieve consistent 60+ FPS UI rendering and a 99.8% crash-free session rate.</li>
-      <li>Managed production app signing, TestFlight distributions, and Apple App Store / Google Play Store enterprise compliance alongside bilingual QA &amp; PM teams.</li>
-    </ul>
 
-    <div class="projects-header">Japanese Enterprise Client Systems (Confidential / Commercial):</div>
-    <div class="project-grid">
-      <div class="project-item">
-        <span class="project-title">Live Social Video Lounge</span><span class="project-badge">Agora RTC</span>
-        <div class="project-desc">Multi-party virtual video room with seat orchestration, interactive audio controls, user moderation, and synchronized room state.</div>
+    <!-- Del-Qui Japan -->
+    <div class="p2-section">
+      <div class="sec-head">International Enterprise Client Delivery</div>
+      <div class="exp-header">
+        <div>
+          <span class="exp-company">Del-Qui Japan (Enterprise Client Engagement)</span> — <span class="exp-role">Senior Full Stack Mobile Engineer</span>
+        </div>
+        <span class="exp-date">Nov 2023 – Mar 2026 | Remote (Tokyo, Japan)</span>
       </div>
-      <div class="project-item">
-        <span class="project-title">On-Demand Food Delivery – Customer</span><span class="project-badge">Stripe &amp; Live GPS</span>
-        <div class="project-desc">Restaurant discovery, custom cart options, Stripe checkout, real-time driver tracking on Google Maps, and order timeline.</div>
+      <ul class="bullets p2-bullets">
+        <li>Engineered high-concurrency real-time interactive systems under rigorous Japanese software engineering standards and bi-weekly Agile sprints.</li>
+        <li>Developed multi-participant live video rooms using Agora RTC SDK with seat reservation, audio moderation, interactive gifts, and real-time socket events.</li>
+        <li>Architected an On-Demand Food Delivery dual-app ecosystem (Customer App + Courier Driver App) featuring live Google Maps GPS tracking and Socket.io dispatch.</li>
+        <li>Refactored state management to Riverpod 2.x, optimizing widget rebuilds to achieve consistent 60+ FPS UI rendering and a 99.8% crash-free session rate.</li>
+        <li>Managed production app signing, TestFlight distributions, and Apple App Store / Google Play Store enterprise compliance alongside bilingual QA &amp; PM teams.</li>
+      </ul>
+
+      <div class="projects-header">Japanese Enterprise Client Systems (Confidential / Commercial)</div>
+      <div class="project-grid">
+        <div class="project-item">
+          <div class="project-top">
+            <span class="project-title">Live Social Video Lounge</span>
+            <span class="project-badge">Agora RTC</span>
+          </div>
+          <div class="project-desc">Multi-party virtual video room with seat orchestration, interactive audio controls, user moderation, and synchronized room state.</div>
+        </div>
+        <div class="project-item">
+          <div class="project-top">
+            <span class="project-title">On-Demand Food Delivery – Customer</span>
+            <span class="project-badge">Stripe &amp; Live GPS</span>
+          </div>
+          <div class="project-desc">Restaurant discovery, custom cart options, Stripe checkout, real-time driver tracking on Google Maps, and order timeline.</div>
+        </div>
+        <div class="project-item" style="grid-column: span 2;">
+          <div class="project-top">
+            <span class="project-title">On-Demand Food Delivery – Courier Driver App</span>
+            <span class="project-badge">Socket.io &amp; Telemetry</span>
+          </div>
+          <div class="project-desc">Courier dispatch application with background GPS telemetry, order acceptance flow, turn-by-turn navigation, and earnings ledger.</div>
+        </div>
+        <div class="project-item" style="grid-column: span 2;">
+          <div class="project-top">
+            <span class="project-title">Techify Care – Support CRM &amp; Ticketing</span>
+            <span class="project-badge">Enterprise Helpdesk</span>
+          </div>
+          <div class="project-desc">Full-cycle customer ticketing and issue tracking CRM with live support chat, automated status notifications, and agent dashboard.</div>
+        </div>
       </div>
-      <div class="project-item" style="grid-column: span 2;">
-        <span class="project-title">On-Demand Food Delivery – Courier Driver App</span><span class="project-badge">Socket.io &amp; Telemetry</span>
-        <div class="project-desc">Courier dispatch application with background GPS telemetry, order acceptance flow, turn-by-turn navigation, and earnings ledger.</div>
+    </div>
+
+    <!-- Architecture Principles -->
+    <div class="p2-section">
+      <div class="sec-head">Key Architecture Principles &amp; AI Delivery Practices</div>
+      <div class="arch-box">
+        <ul class="bullets p2-bullets">
+          <li><strong>Clean Architecture &amp; SOLID Principles:</strong> Separation of Presentation, Domain, and Data layers for testable, modular, and scalable codebases.</li>
+          <li><strong>AI-Assisted Speed with Human Engineering Rigor:</strong> Uses AI coding &amp; verification workflows to accelerate feature delivery, test generation, and refactoring while auditing security and edge cases.</li>
+          <li><strong>State Management Mastery:</strong> Production expertise in Riverpod 2.x, Provider, and BLoC with immutable state models via Freezed.</li>
+          <li><strong>Secure API &amp; Data Pipeline:</strong> Token-based authentication (JWT/NextAuth/OAuth), input validation, offline-first caching (Hive/SQLite), and Prisma/PostgreSQL &amp; MySQL optimization.</li>
+          <li><strong>CI/CD &amp; Automated Testing:</strong> GitHub Actions, Bitrise, Vitest unit tests, Playwright E2E suites, and streamlined deployment to Vercel, TestFlight, App Store, and Google Play.</li>
+        </ul>
       </div>
-      <div class="project-item" style="grid-column: span 2;">
-        <span class="project-title">Techify Care – Support CRM &amp; Ticketing</span><span class="project-badge">Enterprise Helpdesk</span>
-        <div class="project-desc">Full-cycle customer ticketing and issue tracking CRM with live support chat, automated status notifications, and agent dashboard.</div>
+    </div>
+
+    <!-- Education -->
+    <div class="p2-section" style="margin-bottom: 0;">
+      <div class="sec-head">Education &amp; Credentials</div>
+      <div class="edu-box">
+        <div><strong>• Bachelor of Arts (B.A.)</strong> — Mahatma Gandhi Kashi Vidyapith (MGKVP) | 2012 – 2015</div>
+        <div><strong>• Intermediate (12th Grade)</strong> — UP Board | 2010 – 2012 &nbsp;&nbsp;•&nbsp;&nbsp; <strong>High School (10th Grade)</strong> — SSVV | 2009 – 2010</div>
+        <div style="margin-top: 2px;"><strong>• Languages:</strong> English (Intermediate), Hindi (Native)</div>
       </div>
     </div>
   </div>
-
-  <div class="section-title">Key Architecture Principles &amp; AI Delivery Practices</div>
-  <ul class="bullets">
-    <li><strong>Clean Architecture &amp; SOLID Principles:</strong> Separation of Presentation, Domain, and Data layers for testable, modular, and scalable codebases.</li>
-    <li><strong>AI-Assisted Speed with Human Engineering Rigor:</strong> Uses AI coding &amp; verification workflows to accelerate feature delivery, test generation, and refactoring while auditing security and edge cases.</li>
-    <li><strong>State Management Mastery:</strong> Production expertise in Riverpod 2.x, Provider, and BLoC with immutable state models via Freezed.</li>
-    <li><strong>Secure API &amp; Data Pipeline:</strong> Token-based authentication (JWT/NextAuth/OAuth), input validation, offline-first caching (Hive/SQLite), and Prisma/PostgreSQL &amp; MySQL optimization.</li>
-    <li><strong>CI/CD &amp; Automated Testing:</strong> GitHub Actions, Bitrise, Vitest unit tests, Playwright E2E suites, and streamlined deployment to Vercel, TestFlight, App Store, and Google Play.</li>
-  </ul>
-
-  <div class="section-title">Education &amp; Credentials</div>
-  <div class="skills-category"><strong>• Bachelor of Arts (B.A.)</strong> — Mahatma Gandhi Kashi Vidyapith (MGKVP) | 2012 – 2015</div>
-  <div class="skills-category"><strong>• Intermediate (12th Grade)</strong> — UP Board | 2010 – 2012 &nbsp;&nbsp;•&nbsp;&nbsp; <strong>High School (10th Grade)</strong> — SSVV | 2009 – 2010</div>
-  <div class="skills-category" style="margin-top: 4px;"><strong>• Languages:</strong> English (Intermediate), Hindi (Native)</div>
 
 </body>
 </html>

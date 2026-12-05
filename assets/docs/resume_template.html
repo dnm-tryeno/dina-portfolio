@@ -25,15 +25,14 @@
 
     /* ================= FULL-BLEED EXECUTIVE HERO (PAGE 1) ================= */
     .hero {
-      background: linear-gradient(135deg, #eff6ff 0%, #e0f2fe 100%);
-      color: #0f172a;
+      background: linear-gradient(135deg, #172554 0%, #1e3a8a 58%, #0369a1 100%);
+      color: #ffffff;
       padding: 6.5mm 12mm 6mm 12mm;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 14px;
-      border-top: 4px solid #0284c7;
-      border-bottom: 2.5px solid #0ea5e9;
+      border-bottom: 3px solid #38bdf8;
     }
     .hero-left {
       flex: 1;
@@ -48,16 +47,16 @@
     .name {
       font-size: 21pt;
       font-weight: 800;
-      color: #0f172a;
+      color: #ffffff;
       letter-spacing: -0.4px;
       line-height: 1.08;
     }
     .exp-badge {
       font-size: 8pt;
-      font-weight: 800;
-      color: #0369a1;
-      background: #ffffff;
-      border: 1.5px solid #38bdf8;
+      font-weight: 700;
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(186, 230, 253, 0.65);
       padding: 2.5px 9px;
       border-radius: 999px;
       letter-spacing: 0.4px;
@@ -65,8 +64,8 @@
     }
     .title {
       font-size: 9.8pt;
-      font-weight: 700;
-      color: #0369a1;
+      font-weight: 600;
+      color: #bae6fd;
       margin-top: 3.5px;
       margin-bottom: 6px;
     }
@@ -75,7 +74,7 @@
       flex-direction: column;
       gap: 2.5px;
       font-size: 8.1pt;
-      color: #1e293b;
+      color: #f1f5f9;
       font-weight: 500;
     }
     .contact-row {
@@ -84,13 +83,17 @@
       align-items: center;
       gap: 5px 8px;
     }
+    .c-lbl {
+      color: #93c5fd;
+      font-weight: 600;
+    }
     .contact-row a {
-      color: #0f172a;
+      color: #ffffff;
       text-decoration: none;
-      font-weight: 700;
+      font-weight: 600;
     }
     .sep {
-      color: #94a3b8;
+      color: #60a5fa;
       font-weight: 600;
     }
     .photo-box {
@@ -98,7 +101,7 @@
       height: 100px;
       padding: 2.5px;
       border-radius: 8px;
-      border: 2px solid #0284c7;
+      border: 2px solid #bae6fd;
       background: #ffffff;
       flex-shrink: 0;
     }
@@ -123,8 +126,8 @@
     }
     .metric-card {
       background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-top: 2.5px solid #0284c7;
+      border: 1px solid #cbd5e1;
+      border-top: 3px solid #1e3a8a;
       border-radius: 7px;
       padding: 5.5px 6px;
       text-align: center;
@@ -138,7 +141,7 @@
     .metric-label {
       font-size: 6.9pt;
       font-weight: 700;
-      color: #0369a1;
+      color: #1e40af;
       text-transform: uppercase;
       letter-spacing: 0.35px;
       margin-top: 1.5px;
@@ -153,8 +156,8 @@
     }
     .sidebar-panel {
       background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-top: 3px solid #0284c7;
+      border: 1px solid #cbd5e1;
+      border-top: 3px solid #1e3a8a;
       border-radius: 7px;
       padding: 8px 9px;
       display: flex;
@@ -170,7 +173,7 @@
       color: #0f172a;
       text-transform: uppercase;
       letter-spacing: 0.65px;
-      border-bottom: 1.5px solid #e2e8f0;
+      border-bottom: 1.5px solid #cbd5e1;
       padding-bottom: 2.5px;
       margin-bottom: 6px;
     }
@@ -179,14 +182,14 @@
       width: 3.5px;
       height: 11px;
       border-radius: 2px;
-      background: #0284c7;
+      background: #1e3a8a;
       display: inline-block;
       flex-shrink: 0;
     }
     .skill-block {
       background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-left: 3px solid #0ea5e9;
+      border: 1px solid #cbd5e1;
+      border-left: 3px solid #1e40af;
       border-radius: 5px;
       padding: 5px 7.5px;
       margin-bottom: 5.5px;
@@ -197,7 +200,7 @@
     .skill-label {
       font-size: 7.4pt;
       font-weight: 800;
-      color: #0369a1;
+      color: #1e3a8a;
       text-transform: uppercase;
       letter-spacing: 0.35px;
       margin-bottom: 1.5px;
@@ -209,9 +212,9 @@
     }
 
     .summary-card {
-      background: #f0f9ff;
-      border: 1px solid #bae6fd;
-      border-left: 3.5px solid #0284c7;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #1e3a8a;
       border-radius: 7px;
       padding: 7px 9.5px;
       margin-bottom: 8.5px;
@@ -284,13 +287,10 @@
     }
     .project-item {
       background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-left: 3px solid #0284c7;
+      border: 1px solid #cbd5e1;
+      border-left: 3px solid #1e3a8a;
       border-radius: 6px;
       padding: 5.5px 8px;
-    }
-    .project-item.own {
-      border-left-color: #10b981;
     }
     .project-top {
       display: flex;
@@ -311,45 +311,18 @@
       color: #0f172a;
       text-decoration: none;
     }
-    .tag-client {
-      font-size: 6.3pt;
-      font-weight: 800;
-      color: #1e40af;
-      background: #dbeafe;
-      padding: 1px 4.5px;
-      border-radius: 3.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.25px;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-    .tag-own {
-      font-size: 6.3pt;
-      font-weight: 800;
-      color: #065f46;
-      background: #d1fae5;
-      padding: 1px 4.5px;
-      border-radius: 3.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.25px;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
     .project-badge {
       font-size: 6.9pt;
       font-weight: 700;
-      color: #0369a1;
-      background: #e0f2fe;
-      padding: 1px 5px;
+      color: #1e3a8a;
+      background: #e0e7ff;
+      padding: 1px 5.5px;
       border-radius: 3.5px;
       white-space: nowrap;
       display: inline-flex;
       align-items: center;
       gap: 3px;
-    }
-    .project-badge.own-link {
-      color: #065f46;
-      background: #ecfdf5;
+      flex-shrink: 0;
     }
     .project-badge a {
       color: inherit;
@@ -358,9 +331,9 @@
     }
     .project-desc {
       font-size: 7.45pt;
-      color: #475569;
+      color: #334155;
       line-height: 1.27;
-      margin-top: 2.5px;
+      margin-top: 3px;
     }
 
     /* ================= PAGE 2 ================= */
@@ -369,7 +342,7 @@
     }
     .page2-top-bar {
       height: 4px;
-      background: linear-gradient(90deg, #0284c7 0%, #38bdf8 100%);
+      background: linear-gradient(90deg, #172554 0%, #1e40af 55%, #0284c7 100%);
       width: 100%;
     }
     .sub-body {
@@ -412,13 +385,15 @@
 
     .arch-box {
       background: #f8fafc;
-      border: 1px solid #e2e8f0;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
       border-radius: 7px;
       padding: 10px 12px;
     }
     .edu-box {
-      background: #f0f9ff;
-      border: 1px solid #bae6fd;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
       border-radius: 7px;
       padding: 10px 13px;
       font-size: 8.8pt;
@@ -439,19 +414,19 @@
       <div class="title">Senior Full Stack &amp; AI-Assisted Developer | Mobile, Web &amp; Backend Systems Architect</div>
       <div class="contact-grid">
         <div class="contact-row">
-          <span>📍 Remote | Varanasi, UP, India</span>
+          <span><span class="c-lbl">Location:</span> Remote | Varanasi, UP, India</span>
           <span class="sep">|</span>
-          <span>📞 <a href="tel:+919793953764">+91 97939 53764</a></span>
+          <span><span class="c-lbl">Phone:</span> <a href="tel:+919793953764">+91 97939 53764</a></span>
           <span class="sep">|</span>
-          <span>✉️ <a href="mailto:dnm.dpm@gmail.com">dnm.dpm@gmail.com</a></span>
+          <span><span class="c-lbl">Email:</span> <a href="mailto:dnm.dpm@gmail.com">dnm.dpm@gmail.com</a></span>
         </div>
         <div class="contact-row">
-          <span>🌐 Portfolio: <a href="https://dina-portfolio-neon.vercel.app">dina-portfolio-neon.vercel.app</a></span>
+          <span><span class="c-lbl">Portfolio:</span> <a href="https://dina-portfolio-neon.vercel.app">dina-portfolio-neon.vercel.app</a></span>
           <span class="sep">|</span>
-          <span>💻 GitHub: <a href="https://github.com/dnm-tryeno">github.com/dnm-tryeno</a></span>
+          <span><span class="c-lbl">GitHub:</span> <a href="https://github.com/dnm-tryeno">github.com/dnm-tryeno</a></span>
         </div>
         <div class="contact-row">
-          <span>💼 LinkedIn: <a href="https://www.linkedin.com/in/dina-nath-maurya-0a738282/">linkedin.com/in/dina-nath-maurya-0a738282</a></span>
+          <span><span class="c-lbl">LinkedIn:</span> <a href="https://www.linkedin.com/in/dina-nath-maurya-0a738282/">linkedin.com/in/dina-nath-maurya-0a738282</a></span>
         </div>
       </div>
     </div>
@@ -469,11 +444,11 @@
       </div>
       <div class="metric-card">
         <div class="metric-num">9</div>
-        <div class="metric-label">Own Live Store Apps</div>
+        <div class="metric-label">Live Store Apps</div>
       </div>
       <div class="metric-card">
         <div class="metric-num">6+</div>
-        <div class="metric-label">External Client Systems</div>
+        <div class="metric-label">Client Systems</div>
       </div>
       <div class="metric-card">
         <div class="metric-num">100K+</div>
@@ -511,19 +486,19 @@
         <div class="sec-head">Professional Summary</div>
         <div class="summary-card">
           <p class="summary-text">
-            <strong>Senior Full Stack &amp; AI-Assisted Developer</strong> with <strong>6.5+ years</strong> building production apps across <strong>Mobile (Flutter / React Native)</strong>, <strong>Web (Next.js / React / TypeScript)</strong>, and <strong>Backend Cloud (Node.js, PostgreSQL, MySQL, Prisma)</strong>. Founder &amp; builder of <strong>9 self-published live store apps under Tryeno</strong> alongside WebSockets (Socket.io), Agora RTC video rooms, Stripe/Razorpay payments, and AI-assisted Vitest/Playwright workflows for Japanese enterprise clients (<strong>Del-Qui Japan</strong>) and external commercial clients.
+            <strong>Senior Full Stack &amp; AI-Assisted Developer</strong> with <strong>6.5+ years</strong> building production apps across <strong>Mobile (Flutter / React Native)</strong>, <strong>Web (Next.js / React / TypeScript)</strong>, and <strong>Backend Cloud (Node.js, PostgreSQL, MySQL, Prisma)</strong>. Founder &amp; Lead Architect behind <strong>9 live published apps at Tryeno</strong> alongside WebSockets (Socket.io), Agora RTC video rooms, Stripe/Razorpay payments, and AI-assisted Vitest/Playwright workflows for enterprise clients (<strong>Del-Qui Japan</strong>) and commercial web clients.
           </p>
         </div>
 
-        <div class="sec-head">Own Studio &amp; Product Leadership</div>
+        <div class="sec-head">Studio &amp; Product Leadership</div>
         <div class="exp-header">
           <div>
-            <span class="exp-company">Tryeno (Own Company / Product Studio)</span> — <span class="exp-role">Founder &amp; Senior Full Stack Mobile Lead</span>
+            <span class="exp-company">Tryeno</span> — <span class="exp-role">Founder &amp; Senior Full Stack Mobile Lead</span>
           </div>
           <span class="exp-date">June 2021 – Present | Varanasi, India</span>
         </div>
         <ul class="bullets">
-          <li>Built, launched, and scaled <strong>9 self-developed commercial apps</strong> under Tryeno on Google Play &amp; Apple App Store (EdTech, FinTech, POS, Services, Utilities).</li>
+          <li>Architected, launched, and scaled <strong>9 commercial apps at Tryeno</strong> on Google Play &amp; Apple App Store (EdTech, FinTech, POS, Services, Utilities).</li>
           <li>Engineered full-stack client portals &amp; REST APIs with Next.js, Prisma/PostgreSQL, MySQL, NextAuth/JWT, and Cloudflare R2 / Vercel Blob pipelines.</li>
           <li>Applied AI-assisted workflows with Vitest unit tests &amp; Playwright E2E verification to ship features rapidly with high code quality.</li>
           <li>Managed end-to-end App Store Connect &amp; Google Play Console releases, CI/CD signing, ASO, offline caching (Hive/SQLite), and live monitoring.</li>
@@ -531,104 +506,77 @@
       </main>
     </div>
 
-    <!-- Full-Width 3x3 Grid: All 9 Own Published Apps -->
-    <div class="sec-head">Own Published Apps — Tryeno (9 Self-Developed Live Store Apps — Clickable Links)</div>
+    <!-- Full-Width 3x3 Grid: All 9 Tryeno Store Apps -->
+    <div class="sec-head">Published Mobile Products — Tryeno (9 Live Store Apps — Clickable Links)</div>
     <div class="own-grid-9">
-      <div class="project-item own">
+      <div class="project-item">
         <div class="project-top">
           <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.cricket.captain.expense.mgmt&amp;hl=en">FurryCat</a></span>
-          <span class="tag-own">Own App</span>
-        </div>
-        <div style="margin-top: 2px;">
-          <span class="project-badge own-link"><a href="https://apps.apple.com/jp/app/furrycat/id6755180059?l=en-US">App Store ↗</a> | <a href="https://play.google.com/store/apps/details?id=com.cricket.captain.expense.mgmt&amp;hl=en">Play Store ↗</a></span>
+          <span class="project-badge"><a href="https://apps.apple.com/jp/app/furrycat/id6755180059?l=en-US">App Store ↗</a> | <a href="https://play.google.com/store/apps/details?id=com.cricket.captain.expense.mgmt&amp;hl=en">Play Store ↗</a></span>
         </div>
         <div class="project-desc">Esports tournament platform with team creation, bracket matchmaking, live expense analytics, and real-time updates.</div>
       </div>
 
-      <div class="project-item own">
+      <div class="project-item">
         <div class="project-top">
           <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.service.jhatpat.electrician&amp;hl=en">Jhatpat Electrician</a></span>
-          <span class="tag-own">Own App</span>
-        </div>
-        <div style="margin-top: 2px;">
-          <span class="project-badge own-link"><a href="https://play.google.com/store/apps/details?id=com.service.jhatpat.electrician&amp;hl=en">Play Store ↗</a></span>
+          <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.service.jhatpat.electrician&amp;hl=en">Play Store ↗</a></span>
         </div>
         <div class="project-desc">Multi-tier home service app with Customer, Technician &amp; Admin modules, real-time job dispatch, and live geolocation.</div>
       </div>
 
-      <div class="project-item own">
+      <div class="project-item">
         <div class="project-top">
           <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.shop.keep.dnm">ShopKeep POS</a></span>
-          <span class="tag-own">Own App</span>
-        </div>
-        <div style="margin-top: 2px;">
-          <span class="project-badge own-link"><a href="https://play.google.com/store/apps/details?id=com.shop.keep.dnm">Play Store ↗</a></span>
+          <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.shop.keep.dnm">Play Store ↗</a></span>
         </div>
         <div class="project-desc">Point-of-sale inventory system with barcode scanning, automated PDF invoices, cloud sync, and role access.</div>
       </div>
 
-      <div class="project-item own">
+      <div class="project-item">
         <div class="project-top">
           <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.school.app.dnm">Smart School App</a></span>
-          <span class="tag-own">Own App</span>
-        </div>
-        <div style="margin-top: 2px;">
-          <span class="project-badge own-link"><a href="https://play.google.com/store/apps/details?id=com.school.app.dnm">Play Store ↗</a></span>
+          <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.school.app.dnm">Play Store ↗</a></span>
         </div>
         <div class="project-desc">EdTech suite with attendance tracking, video classroom streaming, study repository, and automated fee ledger.</div>
       </div>
 
-      <div class="project-item own">
+      <div class="project-item">
         <div class="project-top">
           <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.tryeno.udharbook">UdharKhata – Ledger</a></span>
-          <span class="tag-own">Own App</span>
-        </div>
-        <div style="margin-top: 2px;">
-          <span class="project-badge own-link"><a href="https://play.google.com/store/apps/details?id=com.tryeno.udharbook">Play Store ↗</a></span>
+          <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.tryeno.udharbook">Play Store ↗</a></span>
         </div>
         <div class="project-desc">Credit/debit ledger with WhatsApp payment reminder links, PDF statements, offline-first sync, and daily backup.</div>
       </div>
 
-      <div class="project-item own">
+      <div class="project-item">
         <div class="project-top">
           <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.tryeno.invoice_app">Invoice Studio</a></span>
-          <span class="tag-own">Own App</span>
-        </div>
-        <div style="margin-top: 2px;">
-          <span class="project-badge own-link"><a href="https://play.google.com/store/apps/details?id=com.tryeno.invoice_app">Play Store ↗</a></span>
+          <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.tryeno.invoice_app">Play Store ↗</a></span>
         </div>
         <div class="project-desc">PDF billing &amp; invoicing engine with multi-currency support, customizable taxes/GST, catalogs, and WhatsApp share.</div>
       </div>
 
-      <div class="project-item own">
+      <div class="project-item">
         <div class="project-top">
           <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.dpm.tucktales&amp;hl=en">TuckTales Stories</a></span>
-          <span class="tag-own">Own App</span>
-        </div>
-        <div style="margin-top: 2px;">
-          <span class="project-badge own-link"><a href="https://play.google.com/store/apps/details?id=com.dpm.tucktales&amp;hl=en">Play Store ↗</a></span>
+          <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.dpm.tucktales&amp;hl=en">Play Store ↗</a></span>
         </div>
         <div class="project-desc">Kids bedtime story app featuring TTS voice narration, lullabies, customizable sleep timer, and offline reading.</div>
       </div>
 
-      <div class="project-item own">
+      <div class="project-item">
         <div class="project-top">
           <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.mimirecall.jlpt">MimiRecall JLPT</a></span>
-          <span class="tag-own">Own App</span>
-        </div>
-        <div style="margin-top: 2px;">
-          <span class="project-badge own-link"><a href="https://play.google.com/store/apps/details?id=com.mimirecall.jlpt">Play Store ↗</a></span>
+          <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.mimirecall.jlpt">Play Store ↗</a></span>
         </div>
         <div class="project-desc">Japanese JLPT N5–N1 Kanji learning app with stroke-order canvas, SM-2 spaced repetition &amp; native TTS audio.</div>
       </div>
 
-      <div class="project-item own">
+      <div class="project-item">
         <div class="project-top">
           <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.rk.QRmaker">QR Maker Studio</a></span>
-          <span class="tag-own">Own App</span>
-        </div>
-        <div style="margin-top: 2px;">
-          <span class="project-badge own-link"><a href="https://play.google.com/store/apps/details?id=com.rk.QRmaker">Play Store ↗</a></span>
+          <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.rk.QRmaker">Play Store ↗</a></span>
         </div>
         <div class="project-desc">Custom branded QR &amp; barcode generator paired with fast CameraX scanner and high-res SVG &amp; PNG export.</div>
       </div>
@@ -645,7 +593,7 @@
       <div class="sec-head">International Enterprise Client Delivery</div>
       <div class="exp-header" style="margin-bottom: 5px;">
         <div>
-          <span class="exp-company">Del-Qui Japan (Enterprise Client Engagement)</span> — <span class="exp-role">Senior Full Stack Mobile Engineer</span>
+          <span class="exp-company">Del-Qui Japan</span> — <span class="exp-role">Senior Full Stack Mobile Engineer</span>
         </div>
         <span class="exp-date">Nov 2023 – Mar 2026 | Remote (Tokyo, Japan)</span>
       </div>
@@ -657,38 +605,34 @@
         <li>Managed production signing, TestFlight distributions, App Store / Play Store compliance, and sprint releases alongside bilingual PM &amp; QA leads.</li>
       </ul>
 
-      <div class="sub-header-inline">Del-Qui Japan Enterprise Client Systems (Confidential / Commercial)</div>
+      <div class="sub-header-inline">Del-Qui Japan Enterprise Systems (Confidential / Commercial)</div>
       <div class="project-grid p2-grid">
         <div class="project-item">
           <div class="project-top">
             <span class="project-title">Live Social Video Lounge</span>
-            <span class="tag-client">Enterprise Client</span>
+            <span class="project-badge">Agora RTC Audio/Video</span>
           </div>
-          <div style="margin-top: 2px;"><span class="project-badge">Agora RTC Audio/Video</span></div>
           <div class="project-desc">Multi-party virtual video room with seat orchestration, audio moderation, virtual gifting, and synchronized real-time room state.</div>
         </div>
         <div class="project-item">
           <div class="project-top">
             <span class="project-title">On-Demand Food Delivery – Customer</span>
-            <span class="tag-client">Enterprise Client</span>
+            <span class="project-badge">Stripe &amp; Live GPS</span>
           </div>
-          <div style="margin-top: 2px;"><span class="project-badge">Stripe &amp; Live GPS</span></div>
           <div class="project-desc">Restaurant discovery, custom cart options, Stripe payment checkout, real-time Google Maps driver tracking, and live order timeline.</div>
         </div>
         <div class="project-item">
           <div class="project-top">
             <span class="project-title">On-Demand Food Delivery – Courier Driver</span>
-            <span class="tag-client">Enterprise Client</span>
+            <span class="project-badge">Socket.io &amp; Telemetry</span>
           </div>
-          <div style="margin-top: 2px;"><span class="project-badge">Socket.io &amp; Telemetry</span></div>
           <div class="project-desc">Courier dispatch app with background GPS telemetry, instant order acceptance, turn-by-turn navigation, and earnings ledger.</div>
         </div>
         <div class="project-item">
           <div class="project-top">
             <span class="project-title">Techify Care – Support CRM &amp; Ticketing</span>
-            <span class="tag-client">Enterprise Client</span>
+            <span class="project-badge">Enterprise Helpdesk</span>
           </div>
-          <div style="margin-top: 2px;"><span class="project-badge">Enterprise Helpdesk</span></div>
           <div class="project-desc">Full-cycle customer ticketing &amp; issue tracking CRM with live support chat, SLA tracking, notifications, and agent dashboard.</div>
         </div>
       </div>
@@ -696,22 +640,20 @@
 
     <!-- External Web & Mobile Client Platforms -->
     <div class="section-block">
-      <div class="sec-head">External Commercial Client Platforms</div>
+      <div class="sec-head">Commercial Client Platforms</div>
       <div class="project-grid p2-grid">
         <div class="project-item">
           <div class="project-top">
             <span class="project-title"><a href="https://chesskidzklub.com/">Chess Kidz Klub Portal</a></span>
-            <span class="tag-client">Client</span>
+            <span class="project-badge"><a href="https://chesskidzklub.com/">Live Site ↗</a></span>
           </div>
-          <div style="margin-top: 2px;"><span class="project-badge"><a href="https://chesskidzklub.com/">Live Site ↗</a></span></div>
           <div class="project-desc">Full-stack Next.js &amp; PostgreSQL academy portal with Prisma, Cloudflare R2 storage, coach feedback, and file retention.</div>
         </div>
         <div class="project-item">
           <div class="project-top">
             <span class="project-title">BestInCity – Discovery</span>
-            <span class="tag-client">Client</span>
+            <span class="project-badge">Commercial App</span>
           </div>
-          <div style="margin-top: 2px;"><span class="project-badge">Client App</span></div>
           <div class="project-desc">Hyperlocal business &amp; merchant directory app with category discovery, merchant onboarding APIs, and FCM notifications.</div>
         </div>
       </div>
@@ -737,7 +679,7 @@
       <div class="edu-box">
         <div><strong>• Bachelor of Arts (B.A.)</strong> — Mahatma Gandhi Kashi Vidyapith (MGKVP) | 2012 – 2015 &nbsp;•&nbsp; <strong>Languages:</strong> English (Intermediate), Hindi (Native)</div>
         <div><strong>• Intermediate (12th)</strong> — UP Board | 2010 – 2012 &nbsp;&nbsp;•&nbsp;&nbsp; <strong>High School (10th)</strong> — SSVV | 2009 – 2010</div>
-        <div><strong>• Live Store Portfolio:</strong> <a href="https://dina-portfolio-neon.vercel.app" style="color: #0284c7; font-weight: 600; text-decoration: none;">dina-portfolio-neon.vercel.app</a> (All 9 Own Apps under Tryeno + External Client Case Studies)</div>
+        <div><strong>• Live Store Portfolio:</strong> <a href="https://dina-portfolio-neon.vercel.app" style="color: #1e40af; font-weight: 700; text-decoration: none;">dina-portfolio-neon.vercel.app</a> (All 9 Live Store Apps at Tryeno + Client Case Studies)</div>
       </div>
     </div>
   </div>

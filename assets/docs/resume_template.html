@@ -266,6 +266,10 @@
       font-weight: 700;
       color: #0f172a;
     }
+    .project-title a {
+      color: #0f172a;
+      text-decoration: none;
+    }
     .project-badge {
       font-size: 6.7pt;
       font-weight: 700;
@@ -274,6 +278,14 @@
       padding: 1px 4.5px;
       border-radius: 4px;
       white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+    .project-badge a {
+      color: #0369a1;
+      text-decoration: underline;
+      text-underline-offset: 1.5px;
     }
     .project-desc {
       font-size: 7.4pt;
@@ -466,61 +478,61 @@
         <li>Managed complete Apple App Store Connect &amp; Google Play Console releases, mentoring engineers and enforcing Clean Architecture code reviews.</li>
       </ul>
 
-      <div class="projects-header">Commercial Production Platforms (Tryeno India)</div>
+      <div class="projects-header">Commercial Production Platforms (Tryeno India) — Click to View Live</div>
       <div class="project-grid">
         <div class="project-item">
           <div class="project-top">
-            <span class="project-title">FurryCat – Tournament</span>
-            <span class="project-badge">App Store | Play Store</span>
+            <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.cricket.captain.expense.mgmt&amp;hl=en">FurryCat – Tournament</a></span>
+            <span class="project-badge"><a href="https://apps.apple.com/jp/app/furrycat/id6755180059?l=en-US">App Store ↗</a> | <a href="https://play.google.com/store/apps/details?id=com.cricket.captain.expense.mgmt&amp;hl=en">Play Store ↗</a></span>
           </div>
           <div class="project-desc">Esports tournament platform with team creation, bracket matchmaking, live expense analytics, and real-time updates.</div>
         </div>
         <div class="project-item">
           <div class="project-top">
-            <span class="project-title">Jhatpat Electrician</span>
-            <span class="project-badge">Play Store</span>
+            <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.service.jhatpat.electrician&amp;hl=en">Jhatpat Electrician</a></span>
+            <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.service.jhatpat.electrician&amp;hl=en">Play Store ↗</a></span>
           </div>
           <div class="project-desc">Multi-tier service platform with Customer, Technician, and Admin modules, real-time job dispatch, and live geolocation.</div>
         </div>
         <div class="project-item">
           <div class="project-top">
-            <span class="project-title">ShopKeep POS – Billing</span>
-            <span class="project-badge">Play Store</span>
+            <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.shop.keep.dnm">ShopKeep POS – Billing</a></span>
+            <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.shop.keep.dnm">Play Store ↗</a></span>
           </div>
           <div class="project-desc">Point-of-sale inventory system with barcode scanning, automated PDF invoice generation, cloud sync, and role access.</div>
         </div>
         <div class="project-item">
           <div class="project-top">
-            <span class="project-title">Smart School &amp; Coaching</span>
-            <span class="project-badge">App Store | Play Store</span>
+            <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.school.app.dnm">Smart School &amp; Coaching</a></span>
+            <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.school.app.dnm">Play Store ↗</a></span>
           </div>
           <div class="project-desc">EdTech institutional suite with attendance tracking, video classroom streaming, study repository, and fee ledger.</div>
         </div>
         <div class="project-item">
           <div class="project-top">
-            <span class="project-title">Chess Kidz Klub Portal</span>
-            <span class="project-badge">Next.js | PostgreSQL</span>
+            <span class="project-title"><a href="https://chesskidzklub.com/">Chess Kidz Klub Portal</a></span>
+            <span class="project-badge"><a href="https://chesskidzklub.com/">Live Site ↗</a></span>
           </div>
-          <div class="project-desc">Full-stack academy &amp; student portal with Prisma, Cloudflare R2 storage, coach feedback analytics, and automated file retention.</div>
+          <div class="project-desc">Full-stack Next.js &amp; PostgreSQL academy portal with Prisma, Cloudflare R2 storage, coach feedback, and file retention.</div>
         </div>
         <div class="project-item">
           <div class="project-top">
             <span class="project-title">BestInCity – Discovery</span>
-            <span class="project-badge">Play Store</span>
+            <span class="project-badge">Production App</span>
           </div>
           <div class="project-desc">Hyperlocal business &amp; merchant directory app with category discovery, merchant onboarding APIs, and FCM notifications.</div>
         </div>
         <div class="project-item">
           <div class="project-top">
-            <span class="project-title">UdharKhata – Credit Book</span>
-            <span class="project-badge">Play Store</span>
+            <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.tryeno.udharbook">UdharKhata – Credit Book</a></span>
+            <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.tryeno.udharbook">Play Store ↗</a></span>
           </div>
           <div class="project-desc">Financial credit/debit ledger with automated WhatsApp payment reminder links, customer PDF statements, and daily backup.</div>
         </div>
         <div class="project-item">
           <div class="project-top">
-            <span class="project-title">Invoice Studio – Billing</span>
-            <span class="project-badge">Play Store</span>
+            <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.tryeno.invoice_app">Invoice Studio – Billing</a></span>
+            <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.tryeno.invoice_app">Play Store ↗</a></span>
           </div>
           <div class="project-desc">Fast invoicing engine with multi-currency support, customizable taxes, item catalogs, and direct WhatsApp sharing.</div>
         </div>
@@ -624,6 +636,34 @@
           <li><strong>Secure API &amp; Data Pipeline:</strong> Token-based authentication (JWT/NextAuth/OAuth), input validation, offline-first caching (Hive/SQLite), and Prisma/PostgreSQL &amp; MySQL optimization.</li>
           <li><strong>CI/CD &amp; Automated Testing:</strong> GitHub Actions, Bitrise, Vitest unit tests, Playwright E2E suites, and streamlined deployment to Vercel, TestFlight, App Store, and Google Play.</li>
         </ul>
+      </div>
+    </div>
+
+    <!-- Published Store Products Strip -->
+    <div class="p2-section">
+      <div class="sec-head">Live Published Store Products (Personal / Indie Releases)</div>
+      <div class="project-grid" style="grid-template-columns: repeat(3, 1fr);">
+        <div class="project-item">
+          <div class="project-top">
+            <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.dpm.tucktales&amp;hl=en">TuckTales</a></span>
+            <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.dpm.tucktales&amp;hl=en">Play Store ↗</a></span>
+          </div>
+          <div class="project-desc">Kids bedtime story app with TTS voice narration &amp; ambient audio.</div>
+        </div>
+        <div class="project-item">
+          <div class="project-top">
+            <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.mimirecall.jlpt">MimiRecall JLPT</a></span>
+            <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.mimirecall.jlpt">Play Store ↗</a></span>
+          </div>
+          <div class="project-desc">Japanese JLPT N5–N1 Kanji canvas &amp; SM-2 spaced-repetition LMS.</div>
+        </div>
+        <div class="project-item">
+          <div class="project-top">
+            <span class="project-title"><a href="https://play.google.com/store/apps/details?id=com.rk.QRmaker">QR Maker Studio</a></span>
+            <span class="project-badge"><a href="https://play.google.com/store/apps/details?id=com.rk.QRmaker">Play Store ↗</a></span>
+          </div>
+          <div class="project-desc">Custom QR/barcode generator &amp; fast CameraX scanner with SVG export.</div>
+        </div>
       </div>
     </div>
 

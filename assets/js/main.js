@@ -9,7 +9,7 @@
 // 1. VERIFIED PRODUCTION DATA CATALOG (10 Live Apps + 4 Client Systems)
 // ==========================================================================
 const projectsData = [
-  // --- 9 REAL LIVE STORE APPLICATIONS ---
+  // --- 10 REAL LIVE STORE APPLICATIONS ---
   {
     id: 'furrycat',
     title: 'FurryCat / Cricket Go – Tournament App',
@@ -255,6 +255,31 @@ const projectsData = [
     },
     iconImg: 'assets/images/app-icons/qrmaker.png',
     accent: '#06b6d4'
+  },
+
+  {
+    id: 'tryenotalk',
+    title: 'TryenoTalk – Speak English Daily',
+    category: ['store', 'own', 'flutter'],
+    ownership: 'Live Store Application',
+    clientName: 'Own Product (Tryeno)',
+    shortDesc: 'Daily English speaking practice app with TOEIC and Eiken exam preparation.',
+    fullDesc: 'TryenoTalk helps learners build a daily English speaking habit with structured practice for TOEIC and Eiken preparation, developed and published by Tryeno.',
+    tags: ['Flutter', 'EdTech', 'English Learning', 'TOEIC', 'Eiken'],
+    stats: {
+      platforms: 'Android (Play Store)',
+      status: 'Live on Google Play Store',
+      rating: 'Live'
+    },
+    features: [
+      'Daily English speaking practice routines',
+      'TOEIC preparation practice',
+      'Eiken preparation practice',
+      'Built and published by Tryeno'
+    ],
+    links: {},
+    iconImg: 'assets/images/favicon.svg',
+    accent: '#0ea5e9'
   },
 
   // --- 4 CLIENT ENTERPRISE SYSTEMS (Del-Qui Japan & Tryeno India - No Store / No Code Links, Details Only) ---
